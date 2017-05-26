@@ -15,11 +15,11 @@ for example:
 
 2. **Image sizes:**
 Images are rendered three different ways in the blog; on the post listing, in the sidebar, and in the body of the post itself. There are two different sizes defined here and this is intended to maximize load-time efficiency & accomodate layout proportions. These sizes assume the picture resolution is 72 (common web image resolution - as opposed to print resolution which is 300)  
-    * * **The main image** is the most flexible since it is only used in the main blog post body. 
-Ideally, the main image is:   
-* listed simply as 'image' in the meta data
-* in a landscape layout (wider than tall) and  
-* at least 4-5 inches tall (otherwise it will get pixelated at larger sizes) 
+    * **The main image** is the most flexible since it is only used in the main blog post body. 
+      * Ideally, the main image is:   
+        * listed simply as 'image' in the meta data
+        * in a landscape layout (wider than tall) and  
+        * at least 4-5 inches tall (otherwise it will get pixelated at larger sizes) 
 
 **The image thumbe** is: 
 * 4 inches wide x 3 inches tall (a 3x3 or 4x4 square is also acceptable)  
