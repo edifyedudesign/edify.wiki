@@ -13,7 +13,7 @@ There are two key things to know about the blog post files:
 
 
 `### Images:`
-`Imag`es are not necessary for a post to work, to make a post without an image, simply leave the image meta data blank (see below). 
+Images are not necessary for a post to work, to make a post without an image, simply leave the image meta data blank (see below). 
 
 However, if you do have an image, follow these guidelines for best results: 
  
