@@ -1,5 +1,6 @@
 # How to Add, Edit, and Manage Blog Post Content
-There are three important parts to a blog post described below. It's important to assemble these correctly as they will enable the code rending the files to do so properly.
+There are three parts to that make up a blog post and each described below. 
+It's important to assemble these correctly as they will enable the code rending the files to do so properly.
 
 ## 1. The Content
 
@@ -8,14 +9,13 @@ Images are not necessary for a post to work, to make a post without an image, si
 
 However, if you do have an image, follow these guidelines for best results: 
  
-1. Image file names should have NO capital letters, NO spaces, and NO special characters (i.e. ?, /, &, $,  dashes are ok) 
+1. **Image file names** should have NO capital letters, NO spaces, and NO special characters (i.e. ?, /, &, $,  dashes are ok) 
 for example:
 `image-file-name.jpg`
 
-2. Image sizes:
-Images are rendered three different ways in the blog; on the post listing, in the sidebar, and in the body of the post itself. There are two different sizes defined here and this is intended to maximize load-time efficiency & accomodate layout proportions. These sizes assume the picture resolution is 72 (common web image resolution - as opposed to print resolution which is 300)
-
-**The main image** is the most flexible since it is only used in the main blog post body. 
+2. **Image sizes:**
+Images are rendered three different ways in the blog; on the post listing, in the sidebar, and in the body of the post itself. There are two different sizes defined here and this is intended to maximize load-time efficiency & accomodate layout proportions. These sizes assume the picture resolution is 72 (common web image resolution - as opposed to print resolution which is 300)  
+    * * **The main image** is the most flexible since it is only used in the main blog post body. 
 Ideally, the main image is:   
 * listed simply as 'image' in the meta data
 * in a landscape layout (wider than tall) and  
