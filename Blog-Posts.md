@@ -9,11 +9,11 @@ All blog post files live in the folder `_posts` as well as the page that all the
 There are two key things to know about the blog post files:  
 * the file ending is `.md` (short for markdown) and enables you to use a shorthand type of html that's faster and easier to type (more on this in a moment). 
 * the file naming pattern is `YYYY-MM-DD-blog-post-name.md` and is important in Jekyll so it lists and renders post chronologically (newest on top). _* Don't worry, I set the config file to render it for users as `blog/blog-post-name`_
-    * As with image file names, blog post files names should have NO capital letters, NO spaces, and NO special characters (i.e. these characters will cause problems in any file name: ?, /, &, $, but dashes are ok) for example: image-file-name.jpg
+    * As with image file names, blog post files names should have NO capital letters, NO spaces, and NO special characters (i.e. these characters will cause problems in any file name: ?, /, &, $, but dashes are ok) for example: `2017-05-25-blog-post-name.md`
 
 
-### Images:
-Images are not necessary for a post to work, to make a post without an image, simply leave the image meta data blank (see below). 
+`### Images:`
+`Imag`es are not necessary for a post to work, to make a post without an image, simply leave the image meta data blank (see below). 
 
 However, if you do have an image, follow these guidelines for best results: 
  
