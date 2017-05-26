@@ -21,9 +21,11 @@ However, if you do have an image, follow these guidelines for best results:
 for example:
 `image-file-name.jpg`
 
-2. **Image file formats**  try to stick with `.png` and `.jpg` file formats - some of the others can cause problems and these two are more than enough to get the job done!
+3. **Image file location** save all blog images in the folder named "blog" inside the folder named "img". 
 
-3. **Image sizes:**
+3. **Image file formats**  try to stick with `.png` and `.jpg` file formats - some of the others can cause problems and these two are more than enough to get the job done!
+
+4. **Image sizes:**
 Images are rendered three different ways in the blog; on the post listing, in the sidebar, and in the body of the post itself. There are two different sizes defined here and this is intended to maximize load-time efficiency & accomodate layout proportions. 
 _*These sizes assume the picture resolution is 72 (common web image resolution - as opposed to print resolution which is 300)_  
     * **The main image** is the most flexible since it is only used in the main blog post body. The main image is:   
