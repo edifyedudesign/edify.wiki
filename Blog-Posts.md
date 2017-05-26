@@ -40,23 +40,23 @@ _*These sizes assume the picture resolution is 72 (common web image resolution -
 Meta data (aka "FrontMatter" in Jekyll) is the list of variables that allow you to enter the information once and it can be duplicated all over the site - saving you a lot of time and effort.
 
 _**Here's the catch**_ - the meta data is very fussy about formatting so be careful to enter the data according to the format below:
-`---
-layout: single-post-layout
-title:  "Services Edify Offers"
-date:   2017-05-24
-categories: Services
-feature_post: false
-width: 'half'
+`---    
+layout: single-post-layout    
+title:  "Services Edify Offers"    
+date:   2017-05-24    
+categories: Services    
+feature_post: false    
+width: 'half'    
+    
+image_thumb: 'featuredpost1-thumb.png'    
+image_thumb_alt: 'Services'    
+    
+image: 'featuredpost1.jpg'    
+image_alt: 'Services'    
+    
+short_description: 'Read more about the services Edify offers. Or you can flip the fun flippy cards and click the pretty button to see this post content.'    
 
-image_thumb: 'featuredpost1-thumb.png'
-image_thumb_alt: 'Services'
-
-image: 'featuredpost1.jpg'
-image_alt: 'Services'
-
-short_description: 'Read more about the services Edify offers. Or you can flip the fun flippy cards and click the pretty button to see this post content.'
-
----`
+---`    
    
 ## Part 3: The Body 
 
