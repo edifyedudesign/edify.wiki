@@ -9,7 +9,7 @@ Images are not necessary for a post to work, to make a post without an image, si
 
 However, if you do have an image, follow these guidelines for best results: 
  
-1. **Image file names** should have NO capital letters, NO spaces, and NO special characters (i.e. ?, /, &, $,  dashes are ok) 
+1. **Image file names** should have NO capital letters, NO spaces, and NO special characters (i.e. these characters will cause problems in any file name: ?, /, &, $, but dashes are ok) 
 for example:
 `image-file-name.jpg`
 
