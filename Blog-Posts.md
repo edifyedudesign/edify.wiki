@@ -39,7 +39,8 @@ _*These sizes assume the picture resolution is 72 (common web image resolution -
 ## Part 2: The Meta Data
 Meta data (aka "FrontMatter" in Jekyll) is the list of variables that allow you to enter the information once and it can be duplicated all over the site - saving you a lot of time and effort.
 
-_**Here's the catch**_ - the meta data is very fussy about formatting so be careful to enter the data according to the format below:
+_**Here's the catch**_ - the meta data is very fussy about formatting so be careful to enter the data according to the format below:    
+
 `---    
 layout: single-post-layout    
 title:  "Services Edify Offers"    
