@@ -12,7 +12,7 @@ There are two key things to know about the blog post files:
     * As with image file names, blog post files names should have NO capital letters, NO spaces, and NO special characters (i.e. these characters will cause problems in any file name: ?, /, &, $, but dashes are ok) for example: `2017-05-25-blog-post-name.md`
 
 
-`### Images:`
+### Images:
 Images are not necessary for a post to work, to make a post without an image, simply leave the image meta data blank (see below). 
 
 However, if you do have an image, follow these guidelines for best results: 
